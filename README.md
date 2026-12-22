@@ -19,7 +19,7 @@ I have also completed additional studying in front-end development through Alura
 - **Observability**: Sentry, OpenTelemetry, Prometheus, Grafana
 - **Templating**: HTML5, Semantic HTML, Pug.js (Jade)
 - **Design & Development**: UX/UI Design, Mobile First, Responsive Design, a11y (Accessibility), i18n (Internationalization), PWA, SEO, Smart TV apps (Samsung Tizen)
-- **AI-assisted Development**: Claude Code, Codex, Devin
+- **AI-assisted Development**: Claude Code, Codex, Devin (at work)
 
 ## Websites & Platforms
 - **🚗 [AutoLoja](https://autoloja.cloud)**: A platform that builds professional websites for car and motorcycle dealerships, with showcase, inventory, and customer service in one place
