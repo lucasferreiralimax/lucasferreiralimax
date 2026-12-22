@@ -8,12 +8,18 @@ I have also completed additional studying in front-end development through Alura
 
 ## Tech Stack & Skills
 
-- **Languages**: Node.js, Python, JavaScript, TypeScript
-- **Front-end Frameworks**: React Native, React.js, Angular, Vue.js, Svelte, Ember.js
-- **UI Libraries**: Angular Material, Vuetify, Quasar
-- **Styling**: CSS, Stylus, Sass, Less, Tailwind CSS
-- **Templating**: HTML5, Pug.js, Jade.js, Semantic HTML
-- **Design & Development**: UX/UI Design, Mobile First, Responsive Design, a11y (Accessibility), i18n (Internationalization)
+- **Languages**: TypeScript, JavaScript, Rust, Python, Kotlin, SQL
+- **Front-end Frameworks**: React, Next.js, Astro, Vue.js, Angular, React Native, Svelte, Ember.js
+- **UI Libraries**: shadcn/ui, Radix UI, React Aria, Base UI, PrimeVue, Angular Material, Vuetify, Quasar
+- **Styling**: Tailwind CSS, CSS, Sass, Less, Stylus
+- **Back-end & APIs**: Node.js, Hono, Fastify, Express, Rust (Axum, Tokio, SQLx), REST, OpenAPI, Zod
+- **Databases & Queues**: PostgreSQL, PostGIS, Prisma, Drizzle ORM, Redis, BullMQ, SQLite
+- **Testing & Code Quality**: Vitest, Playwright, Testing Library, axe-core, ESLint, oxlint, Biome, Prettier, Husky
+- **DevOps & Infrastructure**: Docker, Caddy, GitHub Actions, Turborepo, Firebase Hosting, Vercel, Render, VPS
+- **Observability**: Sentry, OpenTelemetry, Prometheus, Grafana
+- **Templating**: HTML5, Semantic HTML, Pug.js (Jade)
+- **Design & Development**: UX/UI Design, Mobile First, Responsive Design, a11y (Accessibility), i18n (Internationalization), PWA, SEO, Smart TV apps (Samsung Tizen)
+- **AI-assisted Development**: Claude Code, Codex, Devin
 
 ## Websites & Platforms
 - **🚗 [AutoLoja](https://autoloja.cloud)**: A platform that builds professional websites for car and motorcycle dealerships, with showcase, inventory, and customer service in one place
