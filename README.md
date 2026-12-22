@@ -2,7 +2,7 @@
 ## About
 I’m a front-end developer with experience at Innvo Labs, Santander Bank, Claro Brazil, Interfood Importation, Matera, Resource IT Solutions, Fidelity Investments, Votorantim Bank, and IBM.
 
-Currently, I’m studying Systems Analysis and Development at PUC Minas, where I’m developing the project [Save Money](https://savemoney.app.br) — a financial management system that helps control for promoting financial health and resource optimization.
+Currently, I’m studying Systems Analysis and Development at PUC Minas, where I’m developing the project [Save Money](https://savemoney.app.br) — a financial management system that promotes financial health and resource optimization.
 
 I have also completed additional studying in front-end development through Alura and Origamid.
 
@@ -14,6 +14,13 @@ I have also completed additional studying in front-end development through Alura
 - **Styling**: CSS, Stylus, Sass, Less, Tailwind CSS
 - **Templating**: HTML5, Pug.js, Jade.js, Semantic HTML
 - **Design & Development**: UX/UI Design, Mobile First, Responsive Design, a11y (Accessibility), i18n (Internationalization)
+
+## Websites & Platforms
+- **🚗 [AutoLoja](https://autoloja.cloud)**: A platform that builds professional websites for car and motorcycle dealerships, with showcase, inventory, and customer service in one place
+- **🏍️ [Alyson Veículos](https://alysonveiculos.com.br)**: Car and motorcycle dealership website in Pombal-PB
+- **🏠 [Um Bom Lugar](https://1bomlugar.com)**: Real estate listings to buy and rent in the Brazilian northeastern backlands (sertão)
+- **🏁 [Pombal Moto Fest](https://pombalmotofest.com.br)**: Official portal of the motorcycle festival in Pombal-PB, with an admin panel and API
+- **🎟️ [Bate Fica Serra Negra do Norte](https://serranegradonorte.batefica.com.br)**: Event platform with registration, participant list, and a live draw
 
 ## Projects
 - **💻 Business Development**: [Criar.Art](https://criar.art)
@@ -27,11 +34,12 @@ I have also completed additional studying in front-end development through Alura
 - **🖼️ [Up Window Angular](https://up-window-angular.web.app)**: A modern UI component designed for Angular
 - **✨ Tech Logo Libraries**: [Angular](https://angular-techs-logos.web.app), [Vue](https://vue-techs-logos.web.app), [React](https://react-techs-logos.web.app), [React Native](https://www.npmjs.com/package/react-native-techs-logos)
 - **💡 Dark Mode Libraries**: [Vue](https://darkmode-vue.web.app), [Angular](https://darkmode-angular.web.app), [React](https://darkmode-react.web.app)
+- **🧬 Nucleus**: Demo page template for component libraries: [Vue](https://www.npmjs.com/package/nucleus-vue), [React](https://www.npmjs.com/package/nucleus-react-js), [Angular](https://www.npmjs.com/package/nucleus-angular)
 - **↔️ SlideContent Component**: [React](https://slidecontent-reactjs.web.app), [Vue](https://slidecontent-vuejs.web.app), [Angular](https://slidecontent-angularjs.web.app), [Ember](https://slidecontent-ember.web.app)
 - **📚 Google Interface Clones**: [React.js](https://github.com/lucasferreiralimax/google-react), [Angular](https://github.com/lucasferreiralimax/google-angular), [Vue.js](https://github.com/lucasferreiralimax/google-vue), [Svelte](https://github.com/lucasferreiralimax/google-svelte)
 - **📘 Facebook Interface Clones**: [Old (Archived)](https://angular-facebook.web.app), [New (Archived)](https://github.com/lucasferreiralimax/angularbook-new)
 - **♿ Accessibility Projects**:
-  - ✌️ VLibras [Angular ](https://angular-vlibras.web.app), [React](https://react-vlibras.web.app), [Vue](https://vue-vlibras.web.app)
+  - ✌️ VLibras [Angular](https://angular-vlibras.web.app), [React](https://react-vlibras.web.app), [Vue](https://vue-vlibras.web.app)
   - 🎤 Voice Capture: [Angular](https://voicecapture-angular.web.app), [React](https://voicecapture-react.web.app), [Vue](https://voicecapture-vue.web.app)
 
 ### Connect with Me
@@ -47,7 +55,7 @@ I have also completed additional studying in front-end development through Alura
   <img alt="Lucas Ferreira YouTube" width="60px" src="https://raw.githubusercontent.com/lucasferreiralimax/lucasferreiralimax/master/assets/youtube-logo.svg" />
 </a>
 
-<a href="https://docs.microsoft.com/pt-br/users/lucasferreiralimax" target="_blank">
+<a href="https://learn.microsoft.com/pt-br/users/lucasferreiralimax" target="_blank">
   <img alt="Lucas Ferreira Microsoft Docs" width="50px" src="https://raw.githubusercontent.com/lucasferreiralimax/lucasferreiralimax/master/assets/microsoft-logo.svg" />
 </a>
 
